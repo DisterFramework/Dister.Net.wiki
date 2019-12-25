@@ -1,4 +1,4 @@
-* Communication
+* [Communication](https://github.com/DisterFramework/Dister.Net/wiki/Communication)
 * Serialization
 * Logs
 * Exceptions
