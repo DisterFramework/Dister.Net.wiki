@@ -5,3 +5,4 @@ Example:
 new ServiceBuilder<MyService>(new MyService())
     .WithCommunicator(new MyCommunicator<MyService>())
 ```
+Dister.Net ships with SocketCommunicator for master and worker service
